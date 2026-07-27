@@ -1,0 +1,20 @@
+# Grafana Access
+
+## URL
+http://130.185.123.1:30279
+
+## Credentials
+- Username: admin
+- Password: admin123
+
+## Active Alerts (as of $(date))
+1. Watchdog - firing (severity: none)
+2. KubeSchedulerDown - firing (severity: critical)
+3. KubeControllerManagerDown - firing (severity: critical)
+4. KubeProxyDown - firing (severity: critical)
+5. MyAppPodDown - firing (severity: critical) - TESTED ✅
+6. MyAppHighCPU - (severity: warning) - Ready
+
+## Dashboard
+Explore: http://130.185.123.1:30279/explore
+Alert Rules: http://130.185.123.1:30279/alerting/list

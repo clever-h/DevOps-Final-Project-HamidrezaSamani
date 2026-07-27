@@ -1,0 +1,9 @@
+NAME                                                     READY   STATUS    RESTARTS   AGE
+alertmanager-prometheus-kube-prometheus-alertmanager-0   2/2     Running   0          60m
+prometheus-grafana-699c6bf885-tkhbq                      3/3     Running   0          62m
+prometheus-kube-prometheus-operator-55b7f76fb6-8vllv     1/1     Running   0          62m
+prometheus-kube-state-metrics-555589db84-wwnkn           1/1     Running   0          44m
+prometheus-prometheus-kube-prometheus-prometheus-0       2/2     Running   0          62m
+prometheus-prometheus-node-exporter-9cj62                1/1     Running   0          62m
+prometheus-prometheus-node-exporter-kwckr                1/1     Running   0          62m
+prometheus-prometheus-node-exporter-z5kpc                1/1     Running   0          62m

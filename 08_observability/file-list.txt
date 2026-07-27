@@ -1,0 +1,17 @@
+./README.md
+./alert-rule.yaml
+./alertmanager-logs.txt
+./alertmanager-status.txt
+./alerts-status.txt
+./alerts.yaml
+./file-list.txt
+./grafana-dashboard.md
+./grafana-info.txt
+./grafana-screenshot.md
+./monitoring-pods.txt
+./monitoring-services.txt
+./observability-setup.md
+./observability-summary.md
+./prometheus-rules.txt
+./prometheus-rules.yaml
+./runbook.md

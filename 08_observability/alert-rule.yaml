@@ -1,0 +1,29 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: myapp-alerts
+  namespace: monitoring
+  labels:
+    prometheus: kube-prometheus
+    role: alert-rules
+spec:
+  groups:
+  - name: myapp.rules
+    rules:
+    - alert: MyAppPodDown
+      expr: kube_deployment_status_replicas_available{deployment="myapp"} < 1
+      for: 1m
+      labels:
+        severity: critical
+      annotations:
+        summary: "MyApp pod is down!"
+        description: "Deployment myapp has no available replicas for more than 1 minute."
+    
+    - alert: MyAppHighCPU
+      expr: sum(rate(container_cpu_usage_seconds_total{pod=~"myapp-.*"}[5m])) by (pod) > 0.5
+      for: 2m
+      labels:
+        severity: warning
+      annotations:
+        summary: "MyApp high CPU usage"
+        description: "Pod {{ $labels.pod }} is using more than 50% CPU."

@@ -1,0 +1,3 @@
+NAME                     READY   STATUS    RESTARTS   AGE
+myapp-78f78445dd-9qlst   1/1     Running   0          69s
+myapp-78f78445dd-tblhs   1/1     Running   0          69s

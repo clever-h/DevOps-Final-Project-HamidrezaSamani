@@ -1,0 +1,6 @@
+time=2026-07-26T23:36:45.920Z level=INFO source=main.go:196 msg="Starting Alertmanager" version="(version=0.33.1, branch=HEAD, revision=2c8da51e03f3dbbed24f9711ca2d76aab4eef9c5)"
+time=2026-07-26T23:36:45.921Z level=INFO source=main.go:199 msg="Build context" build_context="(go=go1.26.4, platform=linux/amd64, user=root@34d840a05dd5, date=20260704-19:26:21, tags=netgo)"
+time=2026-07-26T23:36:46.093Z level=INFO source=tls_config.go:354 msg="Listening on" address=[::]:9093
+time=2026-07-26T23:36:46.094Z level=INFO source=tls_config.go:400 msg="TLS is disabled." http2=false address=[::]:9093
+time=2026-07-26T23:36:46.299Z level=INFO source=coordinator.go:112 msg="Loading configuration file" component=configuration file=/etc/alertmanager/config_out/alertmanager.env.yaml
+time=2026-07-26T23:36:46.300Z level=INFO source=coordinator.go:125 msg="Completed loading of configuration file" component=configuration file=/etc/alertmanager/config_out/alertmanager.env.yaml

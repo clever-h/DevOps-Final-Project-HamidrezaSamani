@@ -1,0 +1,9 @@
+NAME                                      TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)                      AGE
+alertmanager-operated                     ClusterIP   None            <none>        9093/TCP,9094/TCP,9094/UDP   62m
+prometheus-grafana                        NodePort    10.43.62.73     <none>        80:30279/TCP                 62m
+prometheus-kube-prometheus-alertmanager   ClusterIP   10.43.37.219    <none>        9093/TCP,8080/TCP            62m
+prometheus-kube-prometheus-operator       ClusterIP   10.43.254.19    <none>        443/TCP                      62m
+prometheus-kube-prometheus-prometheus     ClusterIP   10.43.91.136    <none>        9090/TCP,8080/TCP            62m
+prometheus-kube-state-metrics             ClusterIP   10.43.147.238   <none>        8080/TCP                     62m
+prometheus-operated                       ClusterIP   None            <none>        9090/TCP                     62m
+prometheus-prometheus-node-exporter       ClusterIP   10.43.252.129   <none>        9100/TCP                     62m

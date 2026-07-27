@@ -1,0 +1,2 @@
+NAME    TYPE       CLUSTER-IP     EXTERNAL-IP   PORT(S)          AGE
+myapp   NodePort   10.43.155.84   <none>        8000:30792/TCP   77m

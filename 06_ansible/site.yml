@@ -1,0 +1,35 @@
+---
+- hosts: all
+  become: yes
+  tasks:
+    - name: Update apt cache
+      apt:
+        update_cache: yes
+        cache_valid_time: 3600
+
+    - name: Install required packages
+      apt:
+        name:
+          - curl
+          - wget
+          - vim
+          - net-tools
+        state: present
+
+- hosts: master
+  become: yes
+  tasks:
+    - name: Ensure k3s is running
+      service:
+        name: k3s
+        state: started
+        enabled: yes
+
+- hosts: workers
+  become: yes
+  tasks:
+    - name: Ensure k3s-agent is running
+      service:
+        name: k3s-agent
+        state: started
+        enabled: yes

@@ -1,0 +1,21 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+name: myapp-ingress
+namespace: myapp
+annotations:
+traefik.ingress.kubernetes.io/router.entrypoints: web
+specification:
+rules:
+
+host: myapp.local
+http:
+paths:
+
+path: /
+pathType: Prefix
+Backend:
+services:
+name: myapp
+port:
+Number: 8000

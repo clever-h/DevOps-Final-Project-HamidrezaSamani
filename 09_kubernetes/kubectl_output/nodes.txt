@@ -1,0 +1,4 @@
+NAME          STATUS   ROLES           AGE    VERSION
+k8s-master    Ready    control-plane   139m   v1.36.2+k3s1
+k8s-worker1   Ready    worker          132m   v1.36.2+k3s1
+k8s-worker2   Ready    worker          131m   v1.36.2+k3s1
